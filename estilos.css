@@ -1,0 +1,100 @@
+/* 1. Barra de navegación */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f36a6a;
+  padding: 10px;
+}
+.nav__item {
+  color: white;
+  margin-left: 15px;
+}
+.nav__menu {
+  display: flex;
+  list-style: none;
+}
+
+/* 2. Tarjeta de producto */
+.product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #100d0d;
+  padding: 10px;
+  width: 200px;
+  background-color: #aaa;
+}
+
+/* 3. Galería */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* 4. Formulario */
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  background-color: #b76e6e;
+}
+.form__input,
+.form__textarea {
+  margin-bottom: 10px;
+}
+
+/* 5. Encabezado */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 40px;
+}
+
+/* 6. Lista de tareas */
+.tasks {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  list-style: none;
+  font-size: 25px;
+}
+
+/* 7. Testimonial */
+.testimonial {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 30px;
+}
+
+/* 8. Footer */
+.footer {
+  display: flex;
+  justify-content: space-around;
+  background: #f36a6a;
+  color: white;
+  padding: 20px;
+}
+
+/* 9. Precios */
+.pricing {
+  display: flex;
+  gap: 20px;
+}
+.pricing__card {
+  border: 1px solid #000000;
+  padding: 20px;
+}
+
+/* 10. Sidebar */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 150px;
+  font-size: 25px;
+  color: rgb(147, 3, 3);
+}

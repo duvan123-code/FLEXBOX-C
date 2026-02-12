@@ -4,6 +4,7 @@
   justify-content: space-between;
   align-items: center;
   background: #f36a6a;
+  cursor: pointer;
   padding: 10px;
 }
 .nav__item {
@@ -20,10 +21,34 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  border: 1px solid #100d0d;
+  border: 1px solid #888888;
+  border-radius: 10px;
   padding: 10px;
   width: 200px;
   background-color: #aaa;
+}
+
+.product__image {
+  width: 200px;
+  margin-bottom: auto;
+  border-radius: 10px;
+}
+
+.product__button {
+  padding: 7px;
+  border: none;
+  border-radius: 10px;
+  background-color: black;
+  color: white;
+  transition: .3s;
+}
+
+.product__button:hover {
+  background-color: rgb(21, 255, 0);
+  color: black;
+  border-radius: 10px;
+  cursor: pointer;
+  transform: scale(1.05);
 }
 
 /* 3. Galería */
@@ -38,7 +63,7 @@
   display: flex;
   flex-direction: column;
   width: 300px;
-  background-color: #b76e6e;
+  background-color: #ffffff;
 }
 .form__input,
 .form__textarea {
@@ -48,6 +73,7 @@
 /* 5. Encabezado */
 .section-header {
   display: flex;
+  justify-content: space-between;
   align-items: center;
   gap: 10px;
   font-size: 40px;
@@ -57,6 +83,7 @@
 .tasks {
   display: flex;
   justify-content: center;
+  justify-content: space-between;
   gap: 15px;
   list-style: none;
   font-size: 25px;
@@ -68,6 +95,12 @@
   align-items: center;
   gap: 15px;
   font-size: 30px;
+}
+
+.testimonial__avatar {
+  width: 100px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 /* 8. Footer */
